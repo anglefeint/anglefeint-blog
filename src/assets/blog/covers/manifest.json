@@ -738,6 +738,44 @@
           "sha256": "f1ef918d958f933b83adbab3985696c7eb3e017477000673e23d487bbd3a4374"
         }
       ]
+    },
+    "src/assets/blog/jensen-huang-affair-changing-world.webp": {
+      "sourceHash": "f3ef4f844116d537c41b2ef315d7778e302fd2134d3e3a6a4d45d739c65f0aea",
+      "width": 1672,
+      "height": 941,
+      "passthrough": false,
+      "variants": [
+        {
+          "file": "jensen-huang-affair-changing-world-519408e0-f3ef4f844116-589dfafd-400w.webp",
+          "width": 400,
+          "height": 225,
+          "sha256": "1f4962a7f75359425bcf2f3d90cd629c7f6e9f58c59ad5482b7b364f194d90f5"
+        },
+        {
+          "file": "jensen-huang-affair-changing-world-519408e0-f3ef4f844116-589dfafd-640w.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "f1ae0161ef03386c4dd3aa58f64c5428a0975323fc8d849794a81d8022a9521f"
+        },
+        {
+          "file": "jensen-huang-affair-changing-world-519408e0-f3ef4f844116-589dfafd-800w.webp",
+          "width": 800,
+          "height": 450,
+          "sha256": "c97c988d44363ae572458592dfed396c8d911b7186afb15b3a4714084347af3b"
+        },
+        {
+          "file": "jensen-huang-affair-changing-world-519408e0-f3ef4f844116-589dfafd-960w.webp",
+          "width": 960,
+          "height": 540,
+          "sha256": "3aebe1844bcc0c9be827e59ce253db8cfb59f39c3cca7177d8ad6a4a07c5ccf1"
+        },
+        {
+          "file": "jensen-huang-affair-changing-world-519408e0-f3ef4f844116-589dfafd-1200w.webp",
+          "width": 1200,
+          "height": 675,
+          "sha256": "150f5974c127643839fb8fbf466ba5cab4749b82fa2c714c4ebc8ead81e737f9"
+        }
+      ]
     }
   }
 }
