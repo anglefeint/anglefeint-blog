@@ -113,6 +113,18 @@ Upgraded with `npm run upgrade`; the official updater backed up dependency files
 
 Local production-preview browser checks verified the Fragments crystal-blue Frontier arrow, bottom marker and active menu item, then navigation to Decoder Lab and its corresponding mint highlights. Both pages rendered normally and the browser error-log check was empty. Additional palettes remain available through theme defaults; personal configuration was not changed. No commit, push, deployment or live-site verification was performed.
 
+## 0.37.3 to 0.38.0
+
+Upgraded with `npm run upgrade -- --to 0.38.0` after the read-only compatibility preflight. The official schema-1 updater backed up dependency files and completed doctor. Installed Astro 7.4.8 satisfies the unchanged `^7.4.7` peer requirement; personal configuration required no migration. Before this documentation update, all 302 pre-existing tracked files other than the two dependency manifests remained SHA-256 identical.
+
+This release adds article copy-link and native-share controls, shares those controls with Fragments while retaining localized root-feed anchors, and adjusts title/navigation/archive spacing. The cumulative release retains UTF-8 machine-readable exports without adding a BOM. Hosting response-header rules were not changed.
+
+The initial audit identified the transitive `fast-xml-parser` 5.12.0 advisory [GHSA-7cfw-w2rf-f3jc](https://github.com/advisories/GHSA-7cfw-w2rf-f3jc). `npm update fast-xml-parser` installed compatible 5.12.1, with `fast-xml-builder` 1.3.2 and `xml-naming` 0.3.1, without adding overrides or changing direct dependency ranges. The final audit reports zero vulnerabilities. Doctor was rerun after this lockfile change: zero Astro diagnostics, 316 built pages, 72 articles, 27 localized Fragments, nine About pages and nine successful About runtime checks.
+
+Nine-language build-output checks verified the new article's canonical copy-link data, article Markdown and localized llms exports without BOMs, article inclusion in RSS/llms exports, and all three Fragment controls with stable IDs. Local production-preview browser checks covered English article controls, Chinese article layout at 390px, Blog Cards/List switching, Tags navigation and direct arrival at `#Xkar9E4f`. Mobile pages had no horizontal overflow and the Fragment target stayed below the fixed navigation. The archive preference was restored to Cards and the viewport override was reset. The final browser error-log check was empty.
+
+Copy feedback and canonical link data were verified; the browser automation's virtual clipboard did not expose the copied payload, so independent clipboard readback was not verified. The native-share button was exercised, but no completed OS share flow was verified or submitted. No commit, push, deployment or live-site verification was performed. A [Simplified Chinese note](../translations/docs/theme-upgrades.zh-CN.md) covers this upgrade; earlier history does not yet have a Chinese mirror.
+
 ## Future upgrades
 
 Start with a clean or deliberately reviewed working tree and keep a backup of personal content. Read the target release and upgrade notes, then run:
