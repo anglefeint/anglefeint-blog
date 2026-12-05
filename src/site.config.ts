@@ -308,6 +308,7 @@ export const THEME_CONFIG = defineThemeConfig({
     },
   },
   theme: {
+    homeLatestCount: 6,
     blogPageSize: 10,
     fragments: {
       enabled: true,
