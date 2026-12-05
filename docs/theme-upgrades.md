@@ -125,6 +125,12 @@ Nine-language build-output checks verified the new article's canonical copy-link
 
 Copy feedback and canonical link data were verified; the browser automation's virtual clipboard did not expose the copied payload, so independent clipboard readback was not verified. The native-share button was exercised, but no completed OS share flow was verified or submitted. No commit, push, deployment or live-site verification was performed. A [Simplified Chinese note](../translations/docs/theme-upgrades.zh-CN.md) covers this upgrade; earlier history does not yet have a Chinese mirror.
 
+## 0.38.0 to 0.39.0
+
+Upgraded with `npm run upgrade -- --to 0.39.0` after the read-only preflight. The official updater backed up dependencies and completed doctor. Only the theme version and its lock entry changed; SHA-256 comparison confirmed all other pre-existing tracked files were unchanged before updating these notes. Personal content, icons, music, configuration and the six-article homepage setting were retained. No dependency requirements or schema migration was needed, and the dependency audit reported zero vulnerabilities.
+
+The release introduces a flat mobile navigation menu, four compact music controls and bundled site-icon fallbacks, plus a configurable Contact icon. Nine-language build checks confirmed six homepage articles and icon declarations. Local production-preview checks covered desktop Chinese Home, the 390px mobile menu and language selector, Contact artwork, compact player controls, and navigation from the open menu to Blog with automatic menu closure. Blog had no horizontal overflow and the browser error-log check was empty. The temporary viewport override was reset. Audio playback, OS icon caches and other menu dismissal paths were not exercised. No commit, push, deployment or live-site verification was performed.
+
 ## Future upgrades
 
 Start with a clean or deliberately reviewed working tree and keep a backup of personal content. Read the target release and upgrade notes, then run:
