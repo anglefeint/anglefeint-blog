@@ -348,6 +348,7 @@ export const THEME_CONFIG = defineThemeConfig({
         { title: 'Starcraft Main Title', src: '/music/starcraft-main-title.mp3' },
         { title: 'HELL MARCH (Remastered)', src: '/music/hell-march-remastered.mp3' },
         { title: 'The Death of the Overmind', src: '/music/the-death-of-the-overmind.mp3' },
+        { title: 'Introduction (The Legend of Zelda: The Minish Cap)', src: '/music/the-minish-cap-introduction.mp3' },
       ],
     },
   },

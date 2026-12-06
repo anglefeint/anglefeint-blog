@@ -131,6 +131,14 @@ Upgraded with `npm run upgrade -- --to 0.39.0` after the read-only preflight. Th
 
 The release introduces a flat mobile navigation menu, four compact music controls and bundled site-icon fallbacks, plus a configurable Contact icon. Nine-language build checks confirmed six homepage articles and icon declarations. Local production-preview checks covered desktop Chinese Home, the 390px mobile menu and language selector, Contact artwork, compact player controls, and navigation from the open menu to Blog with automatic menu closure. Blog had no horizontal overflow and the browser error-log check was empty. The temporary viewport override was reset. Audio playback, OS icon caches and other menu dismissal paths were not exercised. No commit, push, deployment or live-site verification was performed.
 
+## 0.39.0 to 0.40.0
+
+Upgraded with `npm run upgrade -- --to 0.40.0` after the read-only preflight. The official updater backed up dependencies and completed doctor; the dependency audit reported zero vulnerabilities. No dependency requirement or schema migration was needed. Personal content, existing music and the six-article homepage setting were preserved. Before updating these notes, SHA-256 comparison found changes only to the dependency manifests and the requested playlist configuration.
+
+This release adds Fragment detail URLs and static homepage-preview JSON paging while retaining old feed hashes and discussion identities. Nine-language build checks confirmed six homepage articles, the new music URL, an existing Fragment's detail page and preview JSON. The added MP3 is byte-identical in public/build output. Local production preview verified the 15-track queue and Introduction playback advancing to three seconds with a 47-second duration, then successful pause, plus the Chinese Fragment detail page and return-to-feed link. Browser error logs were empty. Additional preview pages were not exercised because each locale currently has only three Fragments. Live deployment verification remains owner-owned; the owner requested committing and pushing this change.
+
+The owner-selected soundtrack, `Introduction (The Legend of Zelda: The Minish Cap)`, was appended as track 15 at `/music/the-minish-cap-introduction.mp3` (192 kbps stereo, approximately 47 seconds). It was extracted without transcoding from the owner's requested [Zelda Xtreme download](https://www.zeldaxtreme.com/soundtracks/the-minish-cap/); this records the source, not a license grant.
+
 ## Future upgrades
 
 Start with a clean or deliberately reviewed working tree and keep a backup of personal content. Read the target release and upgrade notes, then run:
