@@ -151,6 +151,12 @@ Upgraded with `npm run upgrade -- --to 0.41.1` after the read-only preflight, re
 
 This patch changes article covers to intentional fill stretching, merges default Red Queen video delivery and refines Decoder rendering/history and Fragment share styling. Nine-language build-output checks passed for homepage counts, Introduction music references, About, the existing article and Fragment details. Local production preview verified the English article cover completing its intro and the Decoder Base64 example returning `Follow the white rabbit.`; browser error logs were empty. Red Queen timing, mobile framing, share fallback interactions and performance differences were not separately measured. Deployment and live-site verification remain owner-owned.
 
+## 0.41.1 to 0.41.2
+
+Upgraded with `npm run upgrade -- --to 0.41.2` after the read-only preflight. The official updater backed up dependencies and completed doctor; the dependency audit reported zero vulnerabilities. No configuration or schema migration was needed. Before updating these notes, SHA-256 comparison found changes only to the two dependency manifests; content, configuration, media, the 15-track playlist and six-article homepage setting were preserved.
+
+This patch adds bounded asynchronous Matrix head caches for fractional DPR, reuses the current reduced hero sample, conditionally installs terminal wheel interception and refines homepage Fragment previews. Nine-language output checks passed for homepage counts, Introduction music references, About, article and Fragment detail pages. Local production preview verified Chinese Home, the terminal `help` command and the English article; browser error logs were empty. Fractional-DPR cache behavior, scroll interception transitions, preview media layout and before/after performance were not independently measured. The owner requested commit/push; deployment and live verification remain owner-owned.
+
 ## Future upgrades
 
 Start with a clean or deliberately reviewed working tree and keep a backup of personal content. Read the target release and upgrade notes, then run:
