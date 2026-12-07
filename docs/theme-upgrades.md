@@ -139,6 +139,18 @@ This release adds Fragment detail URLs and static homepage-preview JSON paging w
 
 The owner-selected soundtrack, `Introduction (The Legend of Zelda: The Minish Cap)`, was appended as track 15 at `/music/the-minish-cap-introduction.mp3` (192 kbps stereo, approximately 47 seconds). It was extracted without transcoding from the owner's requested [Zelda Xtreme download](https://www.zeldaxtreme.com/soundtracks/the-minish-cap/); this records the source, not a license grant.
 
+## 0.40.0 to 0.41.0
+
+Upgraded with `npm run upgrade -- --to 0.41.0` after the read-only compatibility preflight. The official updater backed up dependency files and completed doctor; the dependency audit reported zero vulnerabilities. Only the theme version and lock entry changed before updating these notes. SHA-256 comparison preserved all other tracked files, including personal configuration, content and the 15-track playlist. No obsolete `enableHomePassage` setting or custom Canvas/Fragments selectors needed migration.
+
+This release moves Red Queen to native video and the About terminal to DOM/CSS, bounds decorative work, prepares cover edges during builds and adds configurable non-native share links. These are implementation changes, not measured whole-site performance gains. Nine-language output checks confirmed six homepage articles, the Introduction music URL, About output, Fragment detail pages and preview JSON. The built Introduction MP3 remained byte-identical to its public source. Local production preview verified About reading/close, native terminal `help`, Chinese Home and an existing Fragment detail/return link; browser error logs were empty. Red Queen playback, share fallback/native platform behavior and performance comparisons were not separately measured. No commit, push, deployment or live-site verification was performed.
+
+## 0.41.0 to 0.41.1
+
+Upgraded with `npm run upgrade -- --to 0.41.1` after the read-only preflight, retaining the pending 0.41.0 upgrade and notes for the owner's requested combined commit/push. The official updater backed up dependencies and completed doctor; the dependency audit reported zero vulnerabilities. No configuration or schema migration was required. Content, media, the 15-track playlist and six-article homepage configuration remained unchanged against the pre-0.41.0 SHA-256 baseline.
+
+This patch changes article covers to intentional fill stretching, merges default Red Queen video delivery and refines Decoder rendering/history and Fragment share styling. Nine-language build-output checks passed for homepage counts, Introduction music references, About, the existing article and Fragment details. Local production preview verified the English article cover completing its intro and the Decoder Base64 example returning `Follow the white rabbit.`; browser error logs were empty. Red Queen timing, mobile framing, share fallback interactions and performance differences were not separately measured. Deployment and live-site verification remain owner-owned.
+
 ## Future upgrades
 
 Start with a clean or deliberately reviewed working tree and keep a backup of personal content. Read the target release and upgrade notes, then run:
