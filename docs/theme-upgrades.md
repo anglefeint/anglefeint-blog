@@ -163,6 +163,12 @@ Upgraded with `npm run upgrade -- --to 0.41.4` after the read-only preflight. Th
 
 The cumulative release removes article prose blur, About micro-flicker and several decorative pulses, prepares Blog/Tag card tones during builds, and replaces the article network's whole-Canvas color filter with a prepared palette. Card tones add paired normal/hover resources and a lossy encode; palette overlap colors are not claimed pixel-identical. Nine-language output checks passed for homepage counts, Introduction references, Blog, About, the article and Fragment details. Local production preview verified loaded normal/hover card assets, article prose with computed backdrop-filter `none`, and Chinese About; browser error logs were empty. Hover transitions, mobile rendering and before/after performance were not separately measured. No commit, push, deployment or live-site verification was performed.
 
+## 0.41.4 to 0.41.5
+
+Upgraded with `npm run upgrade -- --to 0.41.5` after the read-only preflight. The official updater backed up dependencies and completed doctor; the dependency audit reported zero vulnerabilities. No configuration or schema migration was required. Before updating these notes, SHA-256 comparison found changes only to the dependency manifests; personal content, the revised information-funnel image, media, configuration, the 15-track playlist and six-article homepage setting were preserved.
+
+This release reduces Cyber spotlight geometry, replaces moving atmosphere layers with static tint, removes Blog/Tags floating dust, and makes selected-card glow and shortcut accent stationary while retaining rain and sweeping lights. Nine-language output checks passed for Home, Blog, Tags, About, article and Fragment detail routes plus Introduction references. Local production preview verified Chinese Blog appearance and navigation to Tags; browser error logs were empty. Mobile layout, sustained-hover behavior and before/after performance were not separately measured. No commit, push, deployment or live-site verification was performed.
+
 ## Future upgrades
 
 Start with a clean or deliberately reviewed working tree and keep a backup of personal content. Read the target release and upgrade notes, then run:
