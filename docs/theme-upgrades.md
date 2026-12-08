@@ -169,6 +169,12 @@ Upgraded with `npm run upgrade -- --to 0.41.5` after the read-only preflight. Th
 
 This release reduces Cyber spotlight geometry, replaces moving atmosphere layers with static tint, removes Blog/Tags floating dust, and makes selected-card glow and shortcut accent stationary while retaining rain and sweeping lights. Nine-language output checks passed for Home, Blog, Tags, About, article and Fragment detail routes plus Introduction references. Local production preview verified Chinese Blog appearance and navigation to Tags; browser error logs were empty. Mobile layout, sustained-hover behavior and before/after performance were not separately measured. No commit, push, deployment or live-site verification was performed.
 
+## 0.41.5 to 0.42.0
+
+Upgraded with `npm run upgrade -- --to 0.42.0` after the read-only preflight. The official updater backed up dependencies and completed doctor; the dependency audit reported zero vulnerabilities. No configuration or schema migration was required. Before updating these notes, SHA-256 comparison found changes only to the dependency manifests, preserving personal content/artwork, music, configuration, six homepage articles and Blog page size 10.
+
+This release removes Blog/Tags sweeping beams, adds an off-by-default About Searchlights toggle, unifies archive cover sizing, adds shared Tags navigation and changes homepage Fragment preview batches to six. Nine-language output checks passed for Home counts/music references, Blog, Tags, About, article and Fragment details. Local production preview verified uniform Chinese Blog cards and About Searchlights activation/deactivation; the browser error log was empty. Mobile layouts, six-entry preview pagination (only three notes exist per locale), updated package-default artwork and performance changes were not separately exercised. The owner requested commit/push; deployment and live-site verification remain owner-owned.
+
 ## Future upgrades
 
 Start with a clean or deliberately reviewed working tree and keep a backup of personal content. Read the target release and upgrade notes, then run:
