@@ -157,6 +157,12 @@ Upgraded with `npm run upgrade -- --to 0.41.2` after the read-only preflight. Th
 
 This patch adds bounded asynchronous Matrix head caches for fractional DPR, reuses the current reduced hero sample, conditionally installs terminal wheel interception and refines homepage Fragment previews. Nine-language output checks passed for homepage counts, Introduction music references, About, article and Fragment detail pages. Local production preview verified Chinese Home, the terminal `help` command and the English article; browser error logs were empty. Fractional-DPR cache behavior, scroll interception transitions, preview media layout and before/after performance were not independently measured. The owner requested commit/push; deployment and live verification remain owner-owned.
 
+## 0.41.2 to 0.41.4
+
+Upgraded with `npm run upgrade -- --to 0.41.4` after the read-only preflight. This includes the source-only 0.41.3 changes, which were not separately published to npm. The official updater backed up dependencies and completed doctor; the dependency audit reported zero vulnerabilities. No configuration or schema migration was required. Before updating these notes, SHA-256 comparison found changes only to the dependency manifests; personal content, assets, configuration, the 15-track playlist and six-article homepage setting were preserved.
+
+The cumulative release removes article prose blur, About micro-flicker and several decorative pulses, prepares Blog/Tag card tones during builds, and replaces the article network's whole-Canvas color filter with a prepared palette. Card tones add paired normal/hover resources and a lossy encode; palette overlap colors are not claimed pixel-identical. Nine-language output checks passed for homepage counts, Introduction references, Blog, About, the article and Fragment details. Local production preview verified loaded normal/hover card assets, article prose with computed backdrop-filter `none`, and Chinese About; browser error logs were empty. Hover transitions, mobile rendering and before/after performance were not separately measured. No commit, push, deployment or live-site verification was performed.
+
 ## Future upgrades
 
 Start with a clean or deliberately reviewed working tree and keep a backup of personal content. Read the target release and upgrade notes, then run:
