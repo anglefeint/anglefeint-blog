@@ -25,7 +25,7 @@ Wer KI ernsthaft nutzt, merkt, dass sie auf einem Gebiet brillant und auf einem 
 
 Denken wir nun darüber nach, woraus KI lernt. Sie lernt aus Daten über die Erde. Diese Daten bilden bereits nur einen Teil der Welt ab. Stellt euch die Schritte zwischen der Welt selbst und der Antwort vor, die ihr bekommt:
 
-![Ein Informationstrichter von der realen Welt über menschliche Beobachtung, Aufzeichnungen, Trainingsdaten und die Repräsentation im Modell bis zur Antwort der KI. Bei jedem Schritt bleibt etwas zurück. Konzeptuelle Darstellung, nicht maßstabsgetreu.](../../../assets/blog/ai-is-not-a-god-information-funnel.png)
+![Ein Informationstrichter von der realen Welt über Beobachtungen und Aufzeichnungen von Menschen und Maschinen, Trainingsdaten und die Repräsentation im Modell bis zur Antwort der KI. Bei jedem Schritt bleibt etwas zurück. Konzeptuelle Darstellung, nicht maßstabsgetreu.](../../../assets/blog/ai-is-not-a-god-information-funnel.png)
 
 1. Die reale Welt. Alles, was geschieht, einschließlich all dessen, was niemand sieht.
 2. Was Menschen beobachten. Wir sehen nur einen Teil dessen, was geschieht.

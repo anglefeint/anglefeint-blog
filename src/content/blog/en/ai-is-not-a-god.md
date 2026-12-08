@@ -25,7 +25,7 @@ If you use AI seriously, you’ll find that it can be brilliant in one area and 
 
 Now think about what AI learns from. It learns from data about Earth. That data already represents only part of the world. Picture the steps between the world itself and the answer you get:
 
-![An information funnel from the real world through human observation, records, training data, and model representation to an AI answer. At every step, something is left behind. Conceptual illustration, not to scale.](../../../assets/blog/ai-is-not-a-god-information-funnel.png)
+![An information funnel from the real world through human and machine observation, records, training data, and model representation to an AI answer. At every step, something is left behind. Conceptual illustration, not to scale.](../../../assets/blog/ai-is-not-a-god-information-funnel.png)
 
 1. The real world. Everything that happens, including everything nobody sees.
 2. What humans observe. We see only part of what happens.

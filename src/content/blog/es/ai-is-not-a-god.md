@@ -25,7 +25,7 @@ Si usas la IA en serio, descubrirás que puede ser brillante en un área y asomb
 
 Ahora piensa de qué aprende la IA. Aprende de datos sobre la Tierra. Esos datos ya representan solo una parte del mundo. Imagina los pasos que hay entre el mundo mismo y la respuesta que recibes:
 
-![Un embudo de información desde el mundo real hasta la respuesta de la IA, pasando por la observación humana, los registros, los datos de entrenamiento y la representación del modelo. En cada paso, algo se queda atrás. Ilustración conceptual, no a escala.](../../../assets/blog/ai-is-not-a-god-information-funnel.png)
+![Un embudo de información desde el mundo real hasta la respuesta de la IA, pasando por la observación y los registros de humanos y máquinas, los datos de entrenamiento y la representación del modelo. En cada paso, algo se queda atrás. Ilustración conceptual, no a escala.](../../../assets/blog/ai-is-not-a-god-information-funnel.png)
 
 1. El mundo real. Todo lo que ocurre, incluido todo lo que nadie ve.
 2. Lo que observan los humanos. Solo vemos una parte de lo que ocurre.

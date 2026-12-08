@@ -25,7 +25,7 @@ Se você usa IA a sério, vai perceber que ela pode ser brilhante em uma área e
 
 Agora pense no que a IA usa para aprender. Ela aprende com dados sobre a Terra. Esses dados já representam apenas uma parte do mundo. Imagine as etapas entre o mundo em si e a resposta que você recebe:
 
-![Um funil de informação do mundo real até a resposta da IA, passando pela observação humana, pelos registros, pelos dados de treinamento e pela representação do modelo. A cada etapa, algo fica para trás. Ilustração conceitual, sem escala.](../../../assets/blog/ai-is-not-a-god-information-funnel.png)
+![Um funil de informação do mundo real até a resposta da IA, passando pela observação e pelos registros de humanos e máquinas, pelos dados de treinamento e pela representação do modelo. A cada etapa, algo fica para trás. Ilustração conceitual, sem escala.](../../../assets/blog/ai-is-not-a-god-information-funnel.png)
 
 1. O mundo real. Tudo o que acontece, inclusive tudo o que ninguém vê.
 2. O que os humanos observam. Vemos apenas parte do que acontece.
