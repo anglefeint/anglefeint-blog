@@ -48,13 +48,17 @@ Consult these guides before working on related tasks:
 
 | Task | Location |
 | --- | --- |
-| Site name, domain, author, languages, About, social links, feature switches | `src/site.config.ts` |
+| Configuration entry and machine-readable guidance | `src/site.config.ts` |
+| Site identity and analytics | `src/settings/site.ts` |
+| Feature switches and comments | `src/settings/theme.ts` |
+| Social links and music | `src/settings/social.ts`, `src/settings/music.ts` |
+| Languages, translated site text and About | `src/settings/locales/` |
 | Articles | `src/content/blog/<locale>/<slug>.md` or `.mdx` |
 | Article-relative images | Beside the article |
 | Public images, icons and audio | `public/`; URLs omit `public`, e.g. `/music/song.mp3` |
 | New custom pages | `npm run new-page -- projects --theme cyber`, then edit the generated page |
 
-Keep configuration imports/exports and merge into the existing `defineThemeConfig({...})` object. Arrays replace earlier arrays: preserve entries when adding tracks or links. Inspect `.env` and hosting overrides when site identity behaves differently from the file.
+Keep configuration imports/exports and edit the relevant `src/settings/` module. The existing `defineThemeConfig({...})` entry composes those modules. Arrays replace earlier arrays: preserve entries when adding tracks or links. Inspect `.env` and hosting overrides when site identity behaves differently from the file.
 
 The official machine-readable integration generates `llms.txt`, localized indexes/full-text bundles and article Markdown companions during builds. Do not create `public/llms.txt`: it conflicts with generated output. The previous hand-written guidance is preserved in `docs/previous-llms.txt` for reference; it is not automatically included in generated exports. Preserve article copyright in `src/content/blog/LICENSE`. These exports describe published content, not agent instructions, and do not grant additional reuse rights.
 

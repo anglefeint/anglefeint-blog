@@ -192,3 +192,11 @@ npx @anglefeint/astro-theme@latest upgrade --check
 ```
 
 Do not restore old standard routes or adapter-sync scripts, and do not apply the upstream theme's npm-release or starter-publishing workflow to this blog. See the [upstream upgrade guide](https://github.com/anglefeint/astro-theme-anglefeint/blob/v0.27.1/UPGRADING.md).
+
+## 0.42.0 to 0.43.0
+
+Upgraded with the official updater, retaining schema 1 and existing content/configuration. Added the release-required root override `css-what: 8.1.0` alongside `fflate: 0.7.5`, then ran npm install, audit and doctor successfully (zero vulnerabilities; 361 pages built). The lockfile includes the new PDF-related dependencies. Inline site configuration remains supported and was not split.
+
+Fragment details now generate localized JPEG share cards and support per-note ogImage overrides. Confirmed generated images for the latest Fragment in all nine languages; inspected the English image and verified English/Chinese detail pages, their JPEGs and an existing article/PNG through local production preview (HTTP 200). The release also enables the experimental localized Data archive by default; the blog currently has no Data content, and the build reports empty/missing Data collections. No content, media or personal settings changed. No commit, push or live-site verification was performed.
+
+The owner subsequently requested configuration splitting. Ran the official dry run and migration, creating 14 settings modules with an automatic backup. Added contextual TypeScript checks to theme/social/i18n exports to correct widened string inference from the generated files. Resolved values remain deeply equal to the backup; doctor passed again (361 pages). Updated configuration-location guidance. No commit or push performed.
