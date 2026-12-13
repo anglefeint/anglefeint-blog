@@ -1,3 +1,6 @@
+import dlCypherpunk from './dl-data/cypherpunk.json';
+import dlCyberpunk from './dl-data/cyberpunk.json';
+import dlCommunistEspionage from './dl-data/communist-espionage.json';
 import type { defineThemeConfig } from '@anglefeint/astro-theme/config';
 import { music } from './music';
 
@@ -25,5 +28,6 @@ comments: {
       theme: 'catppuccin_macchiato',
       lang: '',
     },
-music
+music,
+dlData: { topics: [dlCypherpunk, dlCyberpunk, dlCommunistEspionage] }
  } satisfies Parameters<typeof defineThemeConfig>[0]['theme'];

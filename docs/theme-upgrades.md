@@ -200,3 +200,15 @@ Upgraded with the official updater, retaining schema 1 and existing content/conf
 Fragment details now generate localized JPEG share cards and support per-note ogImage overrides. Confirmed generated images for the latest Fragment in all nine languages; inspected the English image and verified English/Chinese detail pages, their JPEGs and an existing article/PNG through local production preview (HTTP 200). The release also enables the experimental localized Data archive by default; the blog currently has no Data content, and the build reports empty/missing Data collections. No content, media or personal settings changed. No commit, push or live-site verification was performed.
 
 The owner subsequently requested configuration splitting. Ran the official dry run and migration, creating 14 settings modules with an automatic backup. Added contextual TypeScript checks to theme/social/i18n exports to correct widened string inference from the generated files. Resolved values remain deeply equal to the backup; doctor passed again (361 pages). Updated configuration-location guidance. No commit or push performed.
+
+## 0.43.0 to 0.44.0
+
+Upgraded with the official updater, which backed up dependency files and completed doctor. Only the dependency manifests changed before these notes; split settings, personal content and media remain unchanged. No additional migration was required. Optional example Data topics were not imported.
+
+Verified the DL Data mobile-menu fix in local production preview at 390px width, both over Files and the Terminal tab. The menu has an opaque rgb(2, 13, 8) background, all visible navigation links pass hit testing above the terminal, and there is no horizontal overflow. Inspected a screenshot of the opened menu. This was a local browser check, not iPhone Safari or live-site verification. No commit or push performed.
+
+Subsequently imported the optional examples at the owner’s request using `astro-theme data init`, with an automatic configuration backup. Added three JSON topics (6 Cypherpunk, 10 Cyberpunk, 18 Communist Espionage records) and registered them in the existing theme settings. Doctor passed with 667 pages; all nine locales contain 34 generated record detail pages. Local browser checks confirmed the 6/10/18 record lists, Chinese record detail pages, and an opaque mobile menu above imported content without horizontal overflow. External source availability and factual accuracy of bundled example records were not audited. No commit or push performed.
+
+## 0.44.0 to 0.44.1
+
+Ran the official upgrade preflight and updater; dependencies were backed up and doctor completed successfully. Reviewed migrations.json: both optional actions (configuration split and Data examples) are already applied. SHA-256 comparison confirms every pre-existing src file, including the imported 34-record topics and split settings, is unchanged. Local production-preview HTTP checks cover Home, Chinese Data index/detail and the latest English Fragment. No commit, push or live-site verification performed.
