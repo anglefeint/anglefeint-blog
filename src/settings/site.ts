@@ -6,5 +6,7 @@ export const site = {
     author: 'AngleFeint',
     description: 'AngleFeint is a personal website and independent blog exploring technology, history, places, and ideas.',
     url: 'https://anglefeint.com',
+    webMcp: { enabled: true },
+    ard: { enabled: true },
     tagline: 'Articles: All rights reserved. · Hosted on Cloudflare.',
   };
