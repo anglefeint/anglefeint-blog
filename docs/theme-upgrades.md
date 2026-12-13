@@ -218,3 +218,9 @@ Ran the official upgrade preflight and updater; dependencies were backed up and 
 Upgraded through the official updater, retaining its dependency backup; doctor passed. Reviewed the upgrade guide and migrations.json: no content migration or further optional action is needed. SHA-256 comparison confirmed only package.json and package-lock.json changed before these notes; personal settings, 34 Data records, articles, Fragments and media are unchanged.
 
 The package now detects local share-image dimensions and MIME types. Confirmed all nine translations of nVOlVjvO keep the existing custom PNG and now emit 1567×1004 and image/png metadata, with matching og:image/twitter:image. The previous automatic Fragment JPEG and article PNG remain intact. Local production-preview HTTP checks passed for both Fragments, the article, a Data detail page and their OG images. No new visual-browser review, commit, push or live-site verification was performed. The existing 3.08 MB custom PNG was retained.
+
+## 0.44.2 to 0.44.3
+
+Ran the official updater with automatic dependency backup; doctor passed. No content migration is required. Reviewed migrations.json guidance and retained original local ogImage paths. SHA-256 comparison confirmed all tracked files except the dependency manifests were unchanged before these notes.
+
+All nine nVOlVjvO pages now reference the same generated 1200×630 JPEG under /_social/custom/ (172,059 bytes versus the original 3,075,378-byte PNG). Verified matching OG/Twitter URLs and dimensions/type metadata, inspected the generated image with its full foreground and blurred side fill, and checked production-preview page/image responses for English/Chinese custom cards, the previous automatic Fragment card and an article. Original illustration and body assets remain unchanged. Deploy the complete dist tree, including _social/custom/. Owner requested commit and push; deployment/live checks remain owner-owned.
