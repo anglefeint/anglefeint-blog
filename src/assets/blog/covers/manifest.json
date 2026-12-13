@@ -55,6 +55,44 @@
         }
       ]
     },
+    "public/images/fragments/between-betraying-his-wife-and-his-country.png": {
+      "sourceHash": "07aa272d6c9706a720fef5d38b47d819908071b731880cba697f27b15faeb6c8",
+      "width": 1567,
+      "height": 1004,
+      "passthrough": false,
+      "variants": [
+        {
+          "file": "between-betraying-his-wife-and-his-count-7fd6d780-07aa272d6c97-589dfafd-400w.webp",
+          "width": 400,
+          "height": 256,
+          "sha256": "e32d2b7d7c1ad91e0059e1a1f4aa1f22fc57ec93ea10de73575cc964db9a20a9"
+        },
+        {
+          "file": "between-betraying-his-wife-and-his-count-7fd6d780-07aa272d6c97-589dfafd-640w.webp",
+          "width": 640,
+          "height": 410,
+          "sha256": "c701b11cc76067beb8b4b370e5525cecc8f9b77bc9f0447d2edd18c62501430b"
+        },
+        {
+          "file": "between-betraying-his-wife-and-his-count-7fd6d780-07aa272d6c97-589dfafd-800w.webp",
+          "width": 800,
+          "height": 513,
+          "sha256": "8d13893e90a7a918bad4314b2efd78e1008bf7c059c998d91939d3f360b38694"
+        },
+        {
+          "file": "between-betraying-his-wife-and-his-count-7fd6d780-07aa272d6c97-589dfafd-960w.webp",
+          "width": 960,
+          "height": 615,
+          "sha256": "d3d6348ceb8cda31d08e8fa1455287cd8d7d7cfeee4c220b43bbf68b2b861d65"
+        },
+        {
+          "file": "between-betraying-his-wife-and-his-count-7fd6d780-07aa272d6c97-589dfafd-1200w.webp",
+          "width": 1200,
+          "height": 769,
+          "sha256": "f9609f3432bb3d8f5af108428828b21e707f74e44e91f1ae0c707ac17e4415b0"
+        }
+      ]
+    },
     "public/images/fragments/starcraft-protoss-carrier.png": {
       "sourceHash": "99931ae1df43f4f2a2b19d9d61a305d0460522c21be7406e66bd22679c485bd5",
       "width": 3412,
