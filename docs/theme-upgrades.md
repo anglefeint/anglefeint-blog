@@ -224,3 +224,9 @@ The package now detects local share-image dimensions and MIME types. Confirmed a
 Ran the official updater with automatic dependency backup; doctor passed. No content migration is required. Reviewed migrations.json guidance and retained original local ogImage paths. SHA-256 comparison confirmed all tracked files except the dependency manifests were unchanged before these notes.
 
 All nine nVOlVjvO pages now reference the same generated 1200×630 JPEG under /_social/custom/ (172,059 bytes versus the original 3,075,378-byte PNG). Verified matching OG/Twitter URLs and dimensions/type metadata, inspected the generated image with its full foreground and blurred side fill, and checked production-preview page/image responses for English/Chinese custom cards, the previous automatic Fragment card and an article. Original illustration and body assets remain unchanged. Deploy the complete dist tree, including _social/custom/. Owner requested commit and push; deployment/live checks remain owner-owned.
+
+## 0.44.3 to 0.44.4
+
+Used the official updater, retaining the dependency backup; doctor passed. No topic/settings migration is required and both optional migrations are already applied. SHA-256 comparison found only dependency-manifest changes before updating these notes.
+
+At 390px, local production preview confirmed the plain Chinese DL Data landing page starts in Data Directory; selecting the Cypherpunk Manifesto moves to Files with six records. A direct Cyberpunk record link opens Files with ten records. No horizontal overflow or browser errors were observed. Confirmed the latest Fragment still uses the compressed custom JPEG with matching OG/Twitter URLs and 1200×630 metadata. Existing personal content, 34 Data records and split settings are preserved. No commit, push or live-site verification performed.
