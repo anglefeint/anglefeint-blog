@@ -212,3 +212,9 @@ Subsequently imported the optional examples at the owner’s request using `astr
 ## 0.44.0 to 0.44.1
 
 Ran the official upgrade preflight and updater; dependencies were backed up and doctor completed successfully. Reviewed migrations.json: both optional actions (configuration split and Data examples) are already applied. SHA-256 comparison confirms every pre-existing src file, including the imported 34-record topics and split settings, is unchanged. Local production-preview HTTP checks cover Home, Chinese Data index/detail and the latest English Fragment. No commit, push or live-site verification performed.
+
+## 0.44.1 to 0.44.2
+
+Upgraded through the official updater, retaining its dependency backup; doctor passed. Reviewed the upgrade guide and migrations.json: no content migration or further optional action is needed. SHA-256 comparison confirmed only package.json and package-lock.json changed before these notes; personal settings, 34 Data records, articles, Fragments and media are unchanged.
+
+The package now detects local share-image dimensions and MIME types. Confirmed all nine translations of nVOlVjvO keep the existing custom PNG and now emit 1567×1004 and image/png metadata, with matching og:image/twitter:image. The previous automatic Fragment JPEG and article PNG remain intact. Local production-preview HTTP checks passed for both Fragments, the article, a Data detail page and their OG images. No new visual-browser review, commit, push or live-site verification was performed. The existing 3.08 MB custom PNG was retained.
