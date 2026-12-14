@@ -250,3 +250,9 @@ At 390px, local production preview loaded the new 115,486-byte 1× idle sprite, 
 Ran the official preflight and updater, retaining the automatic dependency backup; doctor passed. No configuration/content migration is required. SHA-256 comparison confirmed only dependency manifests changed before these notes, preserving personal content, media, Data topics and enabled WebMCP/ARD settings.
 
 Verified all nine built About sidebar links target the same locale’s /data/. Local production preview confirmed English desktop and Chinese 390px sidebar clicks reach their corresponding Data pages; mobile starts in the directory without horizontal overflow. Browser error logs were empty. The ARD manifest still contains three entries and Data HTML includes WebMCP registration. The disabled-Data configuration was not separately built. The owner requested commit and push; deployment/live checks remain owner-owned.
+
+## 0.46.2 to 0.47.0
+
+Ran the official preflight and upgrade, retaining npm, its package-lock.json and the updater’s dependency backup. Doctor passed. Reviewed 0.47.0 guidance: the current npm script remains supported, and no configuration migration, package-manager switch or optional action was required. SHA-256 comparison confirmed only dependency manifests changed before these notes; all content, settings and media were preserved.
+
+Local production-preview HTTP checks passed for Home, Chinese About, DL Data and the latest English Fragment. All checked HTML retained the WebMCP script. The custom Fragment JPEG remains 172,059 bytes and accessible. ARD still exposes three accessible guides with nine locale destinations each. No new visual-browser/native-tool execution or recovery scenario was tested; those are outside this npm upgrade’s changed site behavior. The owner requested commit and push; deployment/live checks remain owner-owned.
