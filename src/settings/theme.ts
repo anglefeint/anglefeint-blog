@@ -1,3 +1,4 @@
+import dlIntelligence from './dl-data/intelligence.json';
 import dlCypherpunk from './dl-data/cypherpunk.json';
 import dlCyberpunk from './dl-data/cyberpunk.json';
 import dlCommunistEspionage from './dl-data/communist-espionage.json';
@@ -29,5 +30,5 @@ comments: {
       lang: '',
     },
 music,
-dlData: { topics: [dlCypherpunk, dlCyberpunk, dlCommunistEspionage] }
+dlData: { topics: [dlCypherpunk, dlCyberpunk, dlCommunistEspionage, dlIntelligence ] }
  } satisfies Parameters<typeof defineThemeConfig>[0]['theme'];
