@@ -17,12 +17,14 @@ export const locale = {
             "signature": "Schau tiefer."
           },
           "contact": {
-            "email": "",
+            "email": "anglefeint@gmail.com",
             "githubUrl": "https://github.com/anglefeint",
             "githubLabel": "Am einfachsten findest du mich auf GitHub"
           },
           "labels": {
-            "contactConnectLead": " "
+            "contactEmailLead": " ",
+            "contactEmailLabel": "anglefeint@gmail.com",
+            "contactConnectLead": " · "
           }
         },
         site: { homeTitle: 'Winkelfinte', hero: 'Technologie, Geschichte, Orte und Ideen erkunden und unterwegs festhalten, was ich entdecke.' },

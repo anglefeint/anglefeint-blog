@@ -17,12 +17,14 @@ export const locale = {
             "signature": "Look deeper."
           },
           "contact": {
-            "email": "",
+            "email": "anglefeint@gmail.com",
             "githubUrl": "https://github.com/anglefeint",
             "githubLabel": "GitHub is the easiest place to find me"
           },
           "labels": {
-            "contactConnectLead": " "
+            "contactEmailLead": " ",
+            "contactEmailLabel": "anglefeint@gmail.com",
+            "contactConnectLead": " · "
           }
         },
         site: { homeTitle: 'AngleFeint', hero: 'Exploring technology, history, places, and ideas — and leaving a record along the way.' },

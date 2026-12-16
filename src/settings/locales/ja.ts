@@ -17,12 +17,14 @@ export const locale = {
             "signature": "もっと深く見よう。"
           },
           "contact": {
-            "email": "",
+            "email": "anglefeint@gmail.com",
             "githubUrl": "https://github.com/anglefeint",
             "githubLabel": "私を見つけるなら GitHub が一番です"
           },
           "labels": {
-            "contactConnectLead": " "
+            "contactEmailLead": " ",
+            "contactEmailLabel": "anglefeint@gmail.com",
+            "contactConnectLead": " · "
           }
         },
         site: { homeTitle: 'アングルフェイント', hero: '技術、歴史、さまざまな場所や思想を探究し、その道のりを記録していく。' },

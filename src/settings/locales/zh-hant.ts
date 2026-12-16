@@ -17,12 +17,14 @@ export const locale = {
             "signature": "看得更深。"
           },
           "contact": {
-            "email": "",
+            "email": "anglefeint@gmail.com",
             "githubUrl": "https://github.com/anglefeint",
             "githubLabel": "在 GitHub 上最容易找到我"
           },
           "labels": {
-            "contactConnectLead": " "
+            "contactEmailLead": " ",
+            "contactEmailLabel": "anglefeint@gmail.com",
+            "contactConnectLead": " · "
           }
         },
         site: { homeTitle: '角度佯攻', hero: '探索技術、歷史、地方與思想，也為沿途的見聞留下記錄。' },

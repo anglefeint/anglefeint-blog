@@ -17,12 +17,14 @@ export const locale = {
             "signature": "Смотри глубже."
           },
           "contact": {
-            "email": "",
+            "email": "anglefeint@gmail.com",
             "githubUrl": "https://github.com/anglefeint",
             "githubLabel": "Проще всего найти меня на GitHub"
           },
           "labels": {
-            "contactConnectLead": " "
+            "contactEmailLead": " ",
+            "contactEmailLabel": "anglefeint@gmail.com",
+            "contactConnectLead": " · "
           }
         },
         site: { homeTitle: 'Угловой финт', hero: 'Исследуя технологии, историю, места и идеи и сохраняя заметки о пройденном пути.' },

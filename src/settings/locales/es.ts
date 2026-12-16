@@ -17,12 +17,14 @@ export const locale = {
             "signature": "Mira más allá."
           },
           "contact": {
-            "email": "",
+            "email": "anglefeint@gmail.com",
             "githubUrl": "https://github.com/anglefeint",
             "githubLabel": "GitHub es el lugar más fácil para encontrarme"
           },
           "labels": {
-            "contactConnectLead": " "
+            "contactEmailLead": " ",
+            "contactEmailLabel": "anglefeint@gmail.com",
+            "contactConnectLead": " · "
           }
         },
         site: { homeTitle: 'Finta Angular', hero: 'Explorando la tecnología, la historia, los lugares y las ideas, y dejando un registro por el camino.' },
