@@ -135,3 +135,9 @@ nVOlVjvO 九语言现均引用 /_social/custom/ 下同一张 1200×630 JPEG，�
 DL Data 改用 /<locale>/dldata/，不再生成旧 /data/ 页面，外部保存的旧链接需要更新。九语言 About 链接和每语言 34 个详情页均采用新路径。本地浏览器确认 #files/cyberpunk 显示十条资料。统一 Pagefind 搜索现涵盖文章、单条碎片和公开资料；WebMCP 提供八个工具，以 search_site 替代 search_records。实测资料 ID、碎片 ID 和文章 slug 查询，各自返回正确结果类型，页头搜索同样能命中资料。检查的 Data 页面无浏览器错误或横向溢出。ARD 已使用新路径和工具名，三份指南均可访问；自定义碎片 OG 保留。未提交、push 或验证线上。
 
 随后按所有者要求导入可选的人工智能专题。官方预览保留已有三个文件，data init 自动备份设置后新增 intelligence.json（11 条资料），并追加到当前专题列表。SHA-256 检查确认原有三个专题文件逐字节不变。doctor 通过，共构建 775 页、索引 522 份搜索文档。九语言各有 45 个资料详情页，资料 ID 无重复。本地浏览器确认中文 AI 列表和知识图集展示，实测 WebMCP 返回四个专题（6/10/18/11 条），统一搜索命中新导入的《Attention Is All You Need》，无浏览器错误。未提交或 push。
+
+## 0.48.0 → 0.48.1
+
+官方 npm 预检、带依赖备份的升级和 doctor 均通过。SHA-256 校验确认受 Git 跟踪的源码、公开资源以及 Astro 和 Wrangler 配置保持不变。构建现在会在 dist/_headers 中为 Markdown 和文本导出生成 UTF-8 响应头规则。
+
+Astro 预览验证了首页、中文 AI 文章及其 Markdown、中文索引、英文 DL Data 和 ARD。使用 Wrangler 4.173.1 在本地测试了全部 113 个 Markdown 和 llms*.txt 文件，均返回 HTTP 200 和预期的 UTF-8 内容类型。Python Requests 无需手动指定编码即可读到与原文件一致的文本。线上响应头仍需在部署后验证。
