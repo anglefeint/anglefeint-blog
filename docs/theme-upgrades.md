@@ -270,3 +270,13 @@ Subsequently imported the optional Artificial Intelligence topic at the owner’
 The official npm preflight, upgrade with dependency backup and doctor passed. SHA-256 checks confirmed tracked source files, public assets and Astro and Wrangler configuration stayed unchanged. The build now generates UTF-8 response headers in dist/_headers for Markdown and text exports.
 
 Astro preview served the home page, Chinese AI article and Markdown, Chinese index, English DL Data and ARD. With Wrangler 4.173.1 running locally, all 113 Markdown and llms*.txt files returned HTTP 200 with the expected UTF-8 content type. Python Requests decoded each response to the original text without an encoding override. Production headers still need verification after deployment.
+
+## 0.48.1 to 0.48.2
+
+The official npm preflight, automatic dependency backup, upgrade and standard doctor passed. The tracked source, public files and Astro and Wrangler settings retained their SHA-256 checksums. Local Wrangler 4.173.1 served all 899 tested resources (775 HTML, 93 Markdown, 20 plain text, nine RSS and two sitemap XML files) with UTF-8 headers. Requests decoded them identically to the build output. Deploy the full dist/ including _headers.
+
+The separate local `astro-theme doctor ai --full --json` checked 90 documents across nine locales and exited 1. It derives /en/ from /en/llms.txt and reports missing RSS and WebMCP there. With defaultLocalePrefix set to never, /en/ redirects via HTML to /. Astro preview confirmed that / contains both discovery tags and serves the English feed, WebMCP module and English index. This appears to be a diagnostic false positive. Browser runtime and production were not tested.
+
+## 0.48.2 to 0.48.3
+
+The official npm preflight, backup, upgrade and doctor passed. The full local AI diagnostic now honors the unprefixed English homepage and reported zero issues across 90 documents in nine locales. Astro preview confirmed the English and Chinese homepages, the /en/ redirect to /, English RSS, a Chinese Markdown article and both English WebMCP assets. Tracked source, public files and deployment settings retained their SHA-256 checksums. WebMCP runtime and production were not tested.

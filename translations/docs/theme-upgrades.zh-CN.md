@@ -141,3 +141,13 @@ DL Data 改用 /<locale>/dldata/，不再生成旧 /data/ 页面，外部保存�
 官方 npm 预检、带依赖备份的升级和 doctor 均通过。SHA-256 校验确认受 Git 跟踪的源码、公开资源以及 Astro 和 Wrangler 配置保持不变。构建现在会在 dist/_headers 中为 Markdown 和文本导出生成 UTF-8 响应头规则。
 
 Astro 预览验证了首页、中文 AI 文章及其 Markdown、中文索引、英文 DL Data 和 ARD。使用 Wrangler 4.173.1 在本地测试了全部 113 个 Markdown 和 llms*.txt 文件，均返回 HTTP 200 和预期的 UTF-8 内容类型。Python Requests 无需手动指定编码即可读到与原文件一致的文本。线上响应头仍需在部署后验证。
+
+## 0.48.1 → 0.48.2
+
+官方 npm 预检、依赖自动备份、升级和常规 doctor 均通过。受 Git 跟踪的源码、公开资源、Astro 和 Wrangler 配置的 SHA-256 校验值保持一致。本地 Wrangler 4.173.1 测试了 899 个资源，包括 775 个 HTML、93 个 Markdown、20 个纯文本、9 个 RSS 和 2 个站点地图 XML。全部返回 UTF-8 响应头，Requests 默认解码结果与构建文件一致。部署时需包含完整的 dist/ 和其中的 _headers。
+
+独立运行本地 `astro-theme doctor ai --full --json` 检查了九种语言的 90 个文档，退出码为 1。诊断工具从 /en/llms.txt 推导出首页 /en/，报告该页缺少 RSS 和 WebMCP。本站 defaultLocalePrefix 为 never，/en/ 通过 HTML 跳转至 /。Astro 预览确认 / 包含两个入口，英文 RSS、WebMCP 脚本及英文索引均可读取，判断为诊断误报。本次未测试浏览器工具运行时或生产环境。
+
+## 0.48.2 → 0.48.3
+
+官方 npm 预检、备份、升级和 doctor 均通过。本地全量 AI 诊断已正确识别不带语言前缀的英文首页，九种语言共 90 个文档未发现问题。Astro 预览验证了中英文首页、/en/ 到 / 的跳转、英文 RSS、中文 Markdown 文章及英文 WebMCP 脚本和索引。受 Git 跟踪的源码、公开资源和部署配置的 SHA-256 校验值保持一致。本次未测试 WebMCP 运行时或生产环境。
