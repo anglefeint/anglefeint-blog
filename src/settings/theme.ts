@@ -1,7 +1,7 @@
-import dlIntelligence from './dl-data/intelligence.json';
-import dlCypherpunk from './dl-data/cypherpunk.json';
-import dlCyberpunk from './dl-data/cyberpunk.json';
-import dlCommunistEspionage from './dl-data/communist-espionage.json';
+import dlIntelligence from '@anglefeint/astro-theme/data/intelligence.json';
+import dlCypherpunk from '@anglefeint/astro-theme/data/cypherpunk.json';
+import dlCyberpunk from '@anglefeint/astro-theme/data/cyberpunk.json';
+import dlCommunistEspionage from '@anglefeint/astro-theme/data/communist-espionage.json';
 import type { defineThemeConfig } from '@anglefeint/astro-theme/config';
 import { music } from './music';
 

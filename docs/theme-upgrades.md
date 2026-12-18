@@ -280,3 +280,15 @@ The separate local `astro-theme doctor ai --full --json` checked 90 documents ac
 ## 0.48.2 to 0.48.3
 
 The official npm preflight, backup, upgrade and doctor passed. The full local AI diagnostic now honors the unprefixed English homepage and reported zero issues across 90 documents in nine locales. Astro preview confirmed the English and Chinese homepages, the /en/ redirect to /, English RSS, a Chinese Markdown article and both English WebMCP assets. Tracked source, public files and deployment settings retained their SHA-256 checksums. WebMCP runtime and production were not tested.
+
+## 0.48.3 to 0.49.0
+
+The official preflight, dependency backup, upgrade and doctor passed. The four registered JSON topics required no migration. Tracked source, public files, Astro and Wrangler configuration retained their checksums. All 775 HTML paths remain, including 45 DL Data records per locale. Markdown, text exports, RSS, sitemaps and _headers were unchanged.
+
+Full local AI diagnostics passed for 90 documents across nine languages. In the Chinese DL Data preview, expanding the AI topic exposed its records while leaving the previous file list in place. Selecting Attention Is All You Need at 390px marked AF-000003 as current. At 1200px the file list showed 11 of 45 records. Neither viewport had horizontal page overflow. Production and WebMCP runtime were not tested.
+
+## 0.49.0 to 0.49.1
+
+The official preflight, dependency backup, upgrade and doctor passed. Comparison against the original 0.44.1 and 0.48.0 package data confirmed that the four topics were unmodified. At the owner's request, src/settings/theme.ts now imports all four from @anglefeint/astro-theme/data so they follow installed theme versions. The local JSON files remain unchanged as backups. Communist Espionage grew from 18 to 74 records in 14 chapters.
+
+The 101 unique IDs include all 45 previous IDs. After migration, doctor built 1,279 pages and search indexed 1,026 documents. Full local AI diagnostics passed for 90 documents. Astro preview verified all 909 record pages and their sitemap entries, the nine directories and About email links. Production and WebMCP runtime were not tested.
