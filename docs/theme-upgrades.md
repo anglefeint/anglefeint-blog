@@ -298,3 +298,9 @@ The 101 unique IDs include all 45 previous IDs. After migration, doctor built 1,
 The official preflight, dependency backup, upgrade and doctor passed. Tracked content, settings and assets retained their checksums. All four bundled topics were unchanged. Each locale retained 101 detail pages. Full local AI diagnostics passed for 90 documents.
 
 Astro preview confirmed the directories, AF-000125 detail pages and About email links in all nine languages. At 390px in Chinese and 1280px in English, selecting the espionage topic and opening the first chapter kept the directory visible, showed three record links and placed 1789–1799 below the title without horizontal page overflow. Production and WebMCP runtime were not tested.
+
+## 0.49.2 to 0.49.3
+
+The official preflight, backup, upgrade and doctor passed. The updater refreshed six unmodified default covers. The manifest now points to 30 replacement variants. After verifying their hashes and checking for remaining references, we moved the 30 superseded variants into the local upgrade backup. The cover check reused all 105 current variants. Personal content, configuration, public assets and all four bundled topics retained their checksums.
+
+Full local AI diagnostics passed for 99 documents. Each locale retained 101 record pages. Astro preview served the homepage and all nine locales' blog lists, latest article, About email links, DL Data directories and AF-000125 pages. In Chromium the latest article and Why I Write loaded the new 400px covers at 390px in Chinese and 800px covers at 1280px in English without horizontal page overflow. Production and WebMCP runtime were not tested.
