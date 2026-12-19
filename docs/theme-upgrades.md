@@ -292,3 +292,9 @@ Full local AI diagnostics passed for 90 documents across nine languages. In the 
 The official preflight, dependency backup, upgrade and doctor passed. Comparison against the original 0.44.1 and 0.48.0 package data confirmed that the four topics were unmodified. At the owner's request, src/settings/theme.ts now imports all four from @anglefeint/astro-theme/data so they follow installed theme versions. The local JSON files remain unchanged as backups. Communist Espionage grew from 18 to 74 records in 14 chapters.
 
 The 101 unique IDs include all 45 previous IDs. After migration, doctor built 1,279 pages and search indexed 1,026 documents. Full local AI diagnostics passed for 90 documents. Astro preview verified all 909 record pages and their sitemap entries, the nine directories and About email links. Production and WebMCP runtime were not tested.
+
+## 0.49.1 to 0.49.2
+
+The official preflight, dependency backup, upgrade and doctor passed. Tracked content, settings and assets retained their checksums. All four bundled topics were unchanged. Each locale retained 101 detail pages. Full local AI diagnostics passed for 90 documents.
+
+Astro preview confirmed the directories, AF-000125 detail pages and About email links in all nine languages. At 390px in Chinese and 1280px in English, selecting the espionage topic and opening the first chapter kept the directory visible, showed three record links and placed 1789–1799 below the title without horizontal page overflow. Production and WebMCP runtime were not tested.
