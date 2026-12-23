@@ -16,7 +16,7 @@ Este site é feito com [Astro](https://astro.build/) · [Anglefeint Theme](https
 
 ## Desenvolvimento
 
-Requer Node.js 22.12.0 ou superior.
+Requer Node.js 22.23.4 ou superior.
 
 ```bash
 npm ci

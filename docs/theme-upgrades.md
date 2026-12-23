@@ -304,3 +304,15 @@ Astro preview confirmed the directories, AF-000125 detail pages and About email 
 The official preflight, backup, upgrade and doctor passed. The updater refreshed six unmodified default covers. The manifest now points to 30 replacement variants. After verifying their hashes and checking for remaining references, we moved the 30 superseded variants into the local upgrade backup. The cover check reused all 105 current variants. Personal content, configuration, public assets and all four bundled topics retained their checksums.
 
 Full local AI diagnostics passed for 99 documents. Each locale retained 101 record pages. Astro preview served the homepage and all nine locales' blog lists, latest article, About email links, DL Data directories and AF-000125 pages. In Chromium the latest article and Why I Write loaded the new 400px covers at 390px in Chinese and 800px covers at 1280px in English without horizontal page overflow. Production and WebMCP runtime were not tested.
+
+## 0.49.3 to 0.50.0
+
+The repository pinned 0.49.3 while the local installation still had 0.37.3. The official upgrader completed preflight, backup and upgrade. We scoped the css-select 7.0.0 override to SVGO 4.1.0 and refreshed its stale lockfile entries. npm confirmed domutils 4.1.2 and zero audit findings. Personal settings, content and assets stayed unchanged.
+
+The final doctor built 1,306 pages. Full local AI diagnostics passed for 99 documents. Preview checks covered the home, Blog, Tags, About, DL Data, Why I Write and RSS routes in nine languages. In Edge at 390px in Chinese and 1280px in English, searching for a title narrowed the new list to one article. Clearing it restored all nine. The AI filter matched all five links in the tag template. Blog and Tags had no horizontal page overflow. Production and WebMCP runtime were not tested.
+
+## 0.50.0 to 0.50.1
+
+The official preflight, backup, upgrade and doctor passed on Node.js 24.14.1. The project and all nine READMEs now require Node.js 22.23.4 or later. npm audit reported no vulnerabilities. The hosting environment was not checked.
+
+Local preview verified matching Open Graph and Twitter image URLs and successful image responses on 54 pages across nine languages, including the new default image and the article image for Why I Write. Archive search and AI tag filtering passed at 390px in Chinese and 1280px in English. Full local AI diagnostics passed for 99 documents.

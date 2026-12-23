@@ -16,7 +16,7 @@ Built with [Astro](https://astro.build/) · [Anglefeint Theme](https://github.co
 
 ## Development
 
-Requires Node.js 22.12.0 or later.
+Requires Node.js 22.23.4 or later.
 
 ```bash
 npm ci

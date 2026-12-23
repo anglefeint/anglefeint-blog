@@ -16,7 +16,7 @@ Este sitio está construido con [Astro](https://astro.build/) · [Anglefeint The
 
 ## Desarrollo
 
-Requiere Node.js 22.12.0 o posterior.
+Requiere Node.js 22.23.4 o posterior.
 
 ```bash
 npm ci
