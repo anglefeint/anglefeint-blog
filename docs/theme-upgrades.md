@@ -316,3 +316,9 @@ The final doctor built 1,306 pages. Full local AI diagnostics passed for 99 docu
 The official preflight, backup, upgrade and doctor passed on Node.js 24.14.1. The project and all nine READMEs now require Node.js 22.23.4 or later. npm audit reported no vulnerabilities. The hosting environment was not checked.
 
 Local preview verified matching Open Graph and Twitter image URLs and successful image responses on 54 pages across nine languages, including the new default image and the article image for Why I Write. Archive search and AI tag filtering passed at 390px in Chinese and 1280px in English. Full local AI diagnostics passed for 99 documents.
+
+## 0.50.1 to 0.51.0
+
+The official preflight, backup, upgrade and doctor passed. Only the theme package changed in the dependency files. npm audit reported no vulnerabilities. All 99 documents passed full local AI diagnostics.
+
+Local preview checks covered nine languages. In Edge, the 390px Chinese archive opened articles directly and the player drawer closed both manually and after inactivity. At 1280px the English preview opened the article in a new tab. Search and AI tag filtering passed at both widths. Media playback and production were not tested.
