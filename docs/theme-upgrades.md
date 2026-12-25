@@ -322,3 +322,9 @@ Local preview verified matching Open Graph and Twitter image URLs and successful
 The official preflight, backup, upgrade and doctor passed. Only the theme package changed in the dependency files. npm audit reported no vulnerabilities. All 99 documents passed full local AI diagnostics.
 
 Local preview checks covered nine languages. In Edge, the 390px Chinese archive opened articles directly and the player drawer closed both manually and after inactivity. At 1280px the English preview opened the article in a new tab. Search and AI tag filtering passed at both widths. Media playback and production were not tested.
+
+## 0.51.0 to 0.52.0
+
+The official preflight, backup, upgrade and doctor passed. The built-in Night Express guide is enabled by default. There were no custom Help routes or legacy About overrides to migrate. npm audit found no vulnerabilities.
+
+Local preview checks covered all nine languages, including Help. In Edge with reduced motion, the 390px Chinese and 1280px English guides each showed eight stops. Mode switching, selecting a stop and keyboard navigation worked without horizontal overflow. Archive search, AI tag filtering and article navigation passed. All 99 documents passed local AI diagnostics. Media playback and production were not tested.
