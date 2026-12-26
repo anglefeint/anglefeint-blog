@@ -328,3 +328,9 @@ Local preview checks covered nine languages. In Edge, the 390px Chinese archive 
 The official preflight, backup, upgrade and doctor passed. The built-in Night Express guide is enabled by default. There were no custom Help routes or legacy About overrides to migrate. npm audit found no vulnerabilities.
 
 Local preview checks covered all nine languages, including Help. In Edge with reduced motion, the 390px Chinese and 1280px English guides each showed eight stops. Mode switching, selecting a stop and keyboard navigation worked without horizontal overflow. Archive search, AI tag filtering and article navigation passed. All 99 documents passed local AI diagnostics. Media playback and production were not tested.
+
+## 0.52.0 to 0.54.0
+
+The official upgrader backed up the dependencies and completed doctor. Only the theme package changed. Full local AI diagnostics passed and npm audit reported no vulnerabilities.
+
+In Chrome, hovering over an English archive row selected it and clicking opened the article in a new tab at 1366px. At 390px the Chinese archive opened it in the same tab. Across all nine languages, Help opened at the Blog station and the latest article fit both widths without horizontal overflow. Production was not tested.
