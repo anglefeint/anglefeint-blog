@@ -93,6 +93,44 @@
         }
       ]
     },
+    "public/images/fragments/metaverse-in-the-age-of-ai.png": {
+      "sourceHash": "4761f2562992e7b681157d0def6cce7235612b3bfa4426208408222f102d408a",
+      "width": 1672,
+      "height": 941,
+      "passthrough": false,
+      "variants": [
+        {
+          "file": "metaverse-in-the-age-of-ai-0d21e808-4761f2562992-589dfafd-400w.webp",
+          "width": 400,
+          "height": 225,
+          "sha256": "c380ee6a441d06d44bce5cf174eff719f3b570b81b2e63324772d891e1595a8c"
+        },
+        {
+          "file": "metaverse-in-the-age-of-ai-0d21e808-4761f2562992-589dfafd-640w.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "0b2d77c77d0136fa3cf4c5f00d831955adf02c85a7d26ce38b53a4016b719274"
+        },
+        {
+          "file": "metaverse-in-the-age-of-ai-0d21e808-4761f2562992-589dfafd-800w.webp",
+          "width": 800,
+          "height": 450,
+          "sha256": "b0cc3b0755b588ec1a11347b60a0c8bf132e7bc151ca182216f1d9c7715b0efa"
+        },
+        {
+          "file": "metaverse-in-the-age-of-ai-0d21e808-4761f2562992-589dfafd-960w.webp",
+          "width": 960,
+          "height": 540,
+          "sha256": "875df8a99c85b6d7f70d5b39d27b30d6190a75873ff546ed7c2d12d91733f96e"
+        },
+        {
+          "file": "metaverse-in-the-age-of-ai-0d21e808-4761f2562992-589dfafd-1200w.webp",
+          "width": 1200,
+          "height": 675,
+          "sha256": "2dcd5932ead7a14e9ef617281162584eb1a51a5a31f903dcd9aba327c720553e"
+        }
+      ]
+    },
     "public/images/fragments/starcraft-protoss-carrier.png": {
       "sourceHash": "99931ae1df43f4f2a2b19d9d61a305d0460522c21be7406e66bd22679c485bd5",
       "width": 3412,
