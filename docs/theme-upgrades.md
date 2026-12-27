@@ -334,3 +334,11 @@ Local preview checks covered all nine languages, including Help. In Edge with re
 The official upgrader backed up the dependencies and completed doctor. Only the theme package changed. Full local AI diagnostics passed and npm audit reported no vulnerabilities.
 
 In Chrome, hovering over an English archive row selected it and clicking opened the article in a new tab at 1366px. At 390px the Chinese archive opened it in the same tab. Across all nine languages, Help opened at the Blog station and the latest article fit both widths without horizontal overflow. Production was not tested.
+
+## 0.54.0 to 0.54.1
+
+The official upgrader backed up the dependencies and ran doctor successfully. Only the theme package changed. npm audit and local AI diagnostics reported no findings.
+
+The new-post date formatter returned the expected local dates in New York and Shanghai for the same instant. Follow WRITING_WORKFLOW.md to confirm the US publication date and supply a full timestamp. Fragment timestamps are unchanged.
+
+Local preview checks passed for Home, Blog and the metaverse Fragment in all nine languages. Chrome showed no horizontal overflow on those pages in English at 1366px or Simplified Chinese at 390px. The Fragment image loaded in both layouts. Production was not tested.
