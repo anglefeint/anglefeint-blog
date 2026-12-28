@@ -93,6 +93,44 @@
         }
       ]
     },
+    "public/images/fragments/commcuba.png": {
+      "sourceHash": "8dac48f5a86e6fbb07dcb583b70bb8e7531c5ff76c119284e5d8c3210d044d95",
+      "width": 1672,
+      "height": 941,
+      "passthrough": false,
+      "variants": [
+        {
+          "file": "commcuba-963626da-8dac48f5a86e-589dfafd-400w.webp",
+          "width": 400,
+          "height": 225,
+          "sha256": "762f4a33b20becc5c5f738b2f3fb98277bc27dfb35aa53e10ea38e7297224e37"
+        },
+        {
+          "file": "commcuba-963626da-8dac48f5a86e-589dfafd-640w.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "aeafdc59b986135960ec9e116a892e7320e098fd0a6b1a562e6ef0b6e4cf0544"
+        },
+        {
+          "file": "commcuba-963626da-8dac48f5a86e-589dfafd-800w.webp",
+          "width": 800,
+          "height": 450,
+          "sha256": "1fae5f75709e42c42887d6beb6cfddf7033d730443ba88f891d0ea6e2f087e01"
+        },
+        {
+          "file": "commcuba-963626da-8dac48f5a86e-589dfafd-960w.webp",
+          "width": 960,
+          "height": 540,
+          "sha256": "181f5deaa7a3798cd72f4a588c05b78fbf40735c2df7f39720fd6a6cd168fa8f"
+        },
+        {
+          "file": "commcuba-963626da-8dac48f5a86e-589dfafd-1200w.webp",
+          "width": 1200,
+          "height": 675,
+          "sha256": "6384592af96c6790b6cc5c7d54e8578c1ced99e4f0a6a70d41debca9f4b5fd3e"
+        }
+      ]
+    },
     "public/images/fragments/metaverse-in-the-age-of-ai.png": {
       "sourceHash": "4761f2562992e7b681157d0def6cce7235612b3bfa4426208408222f102d408a",
       "width": 1672,
