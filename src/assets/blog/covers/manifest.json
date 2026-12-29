@@ -169,6 +169,44 @@
         }
       ]
     },
+    "public/images/fragments/soviet-collapse-sequel.png": {
+      "sourceHash": "085497dbb7b4ea4f46bd057e73799957c6a92bcac83a9561502fc29e521a4fb1",
+      "width": 1671,
+      "height": 941,
+      "passthrough": false,
+      "variants": [
+        {
+          "file": "soviet-collapse-sequel-80b3dd1b-085497dbb7b4-589dfafd-400w.webp",
+          "width": 400,
+          "height": 225,
+          "sha256": "c9f4d3f64959bb1433bad7620ada90b0100e122d7170370d9db838f6fe280fcc"
+        },
+        {
+          "file": "soviet-collapse-sequel-80b3dd1b-085497dbb7b4-589dfafd-640w.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "909972c5c27caa9d3ffb9fbd76dc8e536fd934d2b6e596d682a33fdafcae0ea5"
+        },
+        {
+          "file": "soviet-collapse-sequel-80b3dd1b-085497dbb7b4-589dfafd-800w.webp",
+          "width": 800,
+          "height": 451,
+          "sha256": "4ce18e07e3a7e459df1f897b2d1fc4e51fa615b265186f9f19cb730f0d8cf41d"
+        },
+        {
+          "file": "soviet-collapse-sequel-80b3dd1b-085497dbb7b4-589dfafd-960w.webp",
+          "width": 960,
+          "height": 541,
+          "sha256": "1fa3fcfbdfefcb67fd8624530d9593e85d40514b360eb7e87aec31af744ff2e9"
+        },
+        {
+          "file": "soviet-collapse-sequel-80b3dd1b-085497dbb7b4-589dfafd-1200w.webp",
+          "width": 1200,
+          "height": 676,
+          "sha256": "23b38c35fe3725ca9585ade1a2bb894bb7557580c53e3c08a404c48efab59176"
+        }
+      ]
+    },
     "public/images/fragments/starcraft-protoss-carrier.png": {
       "sourceHash": "99931ae1df43f4f2a2b19d9d61a305d0460522c21be7406e66bd22679c485bd5",
       "width": 3412,
