@@ -342,3 +342,9 @@ The official upgrader backed up the dependencies and ran doctor successfully. On
 The new-post date formatter returned the expected local dates in New York and Shanghai for the same instant. Follow WRITING_WORKFLOW.md to confirm the US publication date and supply a full timestamp. Fragment timestamps are unchanged.
 
 Local preview checks passed for Home, Blog and the metaverse Fragment in all nine languages. Chrome showed no horizontal overflow on those pages in English at 1366px or Simplified Chinese at 390px. The Fragment image loaded in both layouts. Production was not tested.
+
+## 0.54.1 to 0.55.1
+
+The official upgrader backed up the dependencies and completed doctor. Only the theme package changed. npm audit and local AI diagnostics reported no findings.
+
+Home, Blog, Fragments and the Soviet Union anniversary Fragment returned successful responses in all nine languages. Chrome showed no horizontal overflow in English at 1366px or Simplified Chinese at 390px. The Fragment particle layer loaded on desktop and stayed absent with reduced motion on mobile. On all four mobile pages the music drawer started offscreen, opened from its tab and closed with Escape. Audio playback and production were not tested.
