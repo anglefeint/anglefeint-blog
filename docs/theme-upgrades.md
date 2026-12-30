@@ -348,3 +348,9 @@ Local preview checks passed for Home, Blog and the metaverse Fragment in all nin
 The official upgrader backed up the dependencies and completed doctor. Only the theme package changed. npm audit and local AI diagnostics reported no findings.
 
 Home, Blog, Fragments and the Soviet Union anniversary Fragment returned successful responses in all nine languages. Chrome showed no horizontal overflow in English at 1366px or Simplified Chinese at 390px. The Fragment particle layer loaded on desktop and stayed absent with reduced motion on mobile. On all four mobile pages the music drawer started offscreen, opened from its tab and closed with Escape. Audio playback and production were not tested.
+
+## 0.55.1 to 0.56.0
+
+The official upgrader backed up the dependencies and completed doctor. Only the theme package changed. npm audit and local AI diagnostics reported no findings.
+
+Local preview returned successful responses for Home, Blog, Fragments and the Soviet Union anniversary Fragment across all nine languages. On each Blog page in Chrome at 1366px, Frontier opened on hover, closed on mouse exit and stayed open after a click. Escape restored focus and Enter reopened it. At 390px the mobile menu opened and closed with simulated taps. Neither width showed horizontal overflow. Production was not tested.
