@@ -245,6 +245,44 @@
         }
       ]
     },
+    "public/images/fragments/swallows-and-golden-cages.png": {
+      "sourceHash": "233807972f1ac7961f9fa10ae28328660a94e753a3f23707028a1003834d6e2b",
+      "width": 1672,
+      "height": 941,
+      "passthrough": false,
+      "variants": [
+        {
+          "file": "swallows-and-golden-cages-822662d8-233807972f1a-589dfafd-400w.webp",
+          "width": 400,
+          "height": 225,
+          "sha256": "758bf82fa8789a32a728a0c9c57030d49dd984960a3a26efd022bb5fb88296d4"
+        },
+        {
+          "file": "swallows-and-golden-cages-822662d8-233807972f1a-589dfafd-640w.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "6b6a37d403ef3ff37e2f9cdb74fd1184425d9b73eec4faa540e9c01c374f88b6"
+        },
+        {
+          "file": "swallows-and-golden-cages-822662d8-233807972f1a-589dfafd-800w.webp",
+          "width": 800,
+          "height": 450,
+          "sha256": "226caf6826dc797e84695becdc8f5f44953eb037cf1658bcaea53bb6bea91bca"
+        },
+        {
+          "file": "swallows-and-golden-cages-822662d8-233807972f1a-589dfafd-960w.webp",
+          "width": 960,
+          "height": 540,
+          "sha256": "4495f7f3c001983c93c015a6e4743d32fdd473109c1199d17ba7c242358e5d65"
+        },
+        {
+          "file": "swallows-and-golden-cages-822662d8-233807972f1a-589dfafd-1200w.webp",
+          "width": 1200,
+          "height": 675,
+          "sha256": "f5707bc82f5c29ecadc99b597fa92ef3b25445af9dbad6c630622c658ec7f9e4"
+        }
+      ]
+    },
     "src/assets/blog/cypherpunk-ideals-ai-and-the-future-of-crypto.webp": {
       "sourceHash": "5df41e788731b9aded41da70eecd77265f7b1e1a721df861ffbb93d77743e4bb",
       "width": 1672,
