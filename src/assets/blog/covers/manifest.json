@@ -131,6 +131,44 @@
         }
       ]
     },
+    "public/images/fragments/creating-a-new-age.png": {
+      "sourceHash": "e41381c410ccc1441af2c1ef19782c0d39f12436bd267d269775cc4d49772676",
+      "width": 1672,
+      "height": 941,
+      "passthrough": false,
+      "variants": [
+        {
+          "file": "creating-a-new-age-ce05b72e-e41381c410cc-589dfafd-400w.webp",
+          "width": 400,
+          "height": 225,
+          "sha256": "015c6100981db14cc2e46312e97bcf44639f4b57ed74d666b630e388bc5ec9ad"
+        },
+        {
+          "file": "creating-a-new-age-ce05b72e-e41381c410cc-589dfafd-640w.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "cc731ba4115348c30504e60cc4581493ca889b2105b1f5a6cca514e4d55ac87b"
+        },
+        {
+          "file": "creating-a-new-age-ce05b72e-e41381c410cc-589dfafd-800w.webp",
+          "width": 800,
+          "height": 450,
+          "sha256": "0e4dc7d2ce7d9e6c15cef5069af54bae066c5a043cb7a2fd2be1fa3c5c5fa2a8"
+        },
+        {
+          "file": "creating-a-new-age-ce05b72e-e41381c410cc-589dfafd-960w.webp",
+          "width": 960,
+          "height": 540,
+          "sha256": "6e80d5b6bfff3b7e8e4ea9af991d464a6e63576592a2daa334267fe76b9aa47d"
+        },
+        {
+          "file": "creating-a-new-age-ce05b72e-e41381c410cc-589dfafd-1200w.webp",
+          "width": 1200,
+          "height": 675,
+          "sha256": "24f434d4da0c65c620977aca206618f247e23588179376a2457642525b2b8f3d"
+        }
+      ]
+    },
     "public/images/fragments/metaverse-in-the-age-of-ai.png": {
       "sourceHash": "4761f2562992e7b681157d0def6cce7235612b3bfa4426208408222f102d408a",
       "width": 1672,
