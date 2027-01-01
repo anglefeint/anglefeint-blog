@@ -28,19 +28,19 @@ Check the installed theme's CLI help and the site's enabled locales before scaff
 npm run new-post -- --help
 ```
 
-For the current nine-language site, replace `your-post-slug` in this command:
+For the current eight-language site, replace `your-post-slug` in this command:
 
 ```sh
-npm run new-post -- your-post-slug --locales en,ja,ko,es,zh,pt-br,de,ru,zh-hant
+npm run new-post -- your-post-slug --locales en,ja,ko,es,pt-br,de,ru,zh-hant
 ```
 
 The command creates `src/content/blog/<locale>/<slug>.md`. Fill these generated files with the source and translations, and remove scaffold placeholders. Do not build a replacement scaffolder or overwrite existing posts.
 
-The current locales are English, Japanese, Korean, Spanish, Simplified Chinese, Brazilian Portuguese, German, Russian, and Traditional Chinese. Recheck configuration if this list changes.
+The current locales are English, Japanese, Korean, Spanish, Brazilian Portuguese, German, Russian, and Traditional Chinese. Use the same locales for Fragments. Existing Simplified Chinese (`zh`) files are retained as an unpublished archive. Recheck `src/settings/locales/index.ts` if this list changes.
 
 ## 4. Translate from English
 
-- Translate the complete English manuscript directly into each of the other eight languages. Do not use another translation as the source for a translation chain.
+- Translate the complete English manuscript directly into each of the other seven languages. Do not use another translation as the source for a translation chain.
 - Preserve meaning, first-person voice, strength of claims, qualifications, rhetorical questions, examples, and attribution. Do not turn the article into a summary or add new claims.
 - Preserve corresponding paragraphs and Markdown structure. Translate visible link text where appropriate, but retain destination URLs. Keep code, mathematical identifiers, and formulas unchanged unless explicitly asked otherwise.
 - Translate titles and descriptions naturally. Retain proper names and technical terms accurately, using established local equivalents where appropriate.

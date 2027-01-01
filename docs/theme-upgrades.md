@@ -354,3 +354,9 @@ Home, Blog, Fragments and the Soviet Union anniversary Fragment returned success
 The official upgrader backed up the dependencies and completed doctor. Only the theme package changed. npm audit and local AI diagnostics reported no findings.
 
 Local preview returned successful responses for Home, Blog, Fragments and the Soviet Union anniversary Fragment across all nine languages. On each Blog page in Chrome at 1366px, Frontier opened on hover, closed on mouse exit and stayed open after a click. Escape restored focus and Enter reopened it. At 390px the mobile menu opened and closed with simulated taps. Neither width showed horizontal overflow. Production was not tested.
+
+## 0.56.0 to 0.57.0
+
+The site now publishes eight registered languages. English remains the default and Traditional Chinese keeps its existing `/zh-hant/` URLs. Removing `zh` from the registry leaves the Simplified Chinese settings, ten articles and ten Fragments in the repository. The writing workflow uses the same eight languages as the creation tools.
+
+The official upgrade backed up dependencies and completed doctor. The lockfile also updated js-yaml to 4.3.3. npm audit and local AI diagnostics reported no findings. Local preview checks passed for eight routes per language. Chrome showed eight language choices on the latest Fragment. The search index and sitemap excluded Simplified Chinese. Six sampled `/zh/` URLs returned 404 locally. No redirects or visitor restrictions were added. Production was not tested.
